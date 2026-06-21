@@ -1,14 +1,14 @@
 {
     "KPlugin": {
         "Id": "org.kde.inlinehtmlview",
-        "Name": "Inline HTML Panel View",
-        "Description": "Embeds a live, scrollable HTML page directly inline within a Plasma panel without collapsing into a popup icon.",
+        "Name": "Panel WebView",
+        "Description": "Live interactive WebEngineView inline in a Plasma panel. Click to expand, right-click for menu.",
         "Category": "Utilities",
         "EnabledByDefault": true,
         "Icon": "text-html",
         "License": "GPL-3.0",
         "Version": "1.0",
-        "Website": "https://github.com/eval-exec/kde-inline-web"
+        "Website": "https://github.com/eval-exec/plasma-panel-webview"
     },
     "KPackageStructure": "Plasma/Applet",
     "X-Plasma-API-Minimum-Version": "6.0",
